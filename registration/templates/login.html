@@ -88,14 +88,14 @@ body {
 <div class="container">
     <form class="form-box" method="post">
         {% csrf_token %}
-        <h2>Login</h2>
+        <h2>Login Page</h2>
 
         <input type="text" placeholder="Username or Email" name="luser" required>
         <input type="password" placeholder="Password" name="lpw" required>
 
         <button type="submit">Login</button>
 
-        <p>Don't have an account? <a href="/">Sign Up</a></p>
+        <p>Don't have an account? <a href="/signup/">Sign Up</a></p>
         
     </form>
 </div>
